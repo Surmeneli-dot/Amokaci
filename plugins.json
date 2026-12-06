@@ -1,0 +1,40 @@
+[
+    {
+        "fileHash": "sha256-6c866ea0a2ec37a1a5e3c7ec497b0c64299c2ba6516118c4befff1c775589a8f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 15898,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "punistek"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "CanliTV9",
+        "description": "Canli TV kategorileri ve kanal katalo\u011fu",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTV9.cs3",
+        "name": "CanliTV9"
+    },
+    {
+        "fileHash": "sha256-7f869f2738ccf85be996d1e390d52c8ac317483b155fc2c3b928672a10c456a3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 31737,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PUUTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 5,
+        "internalName": "CanliTVV",
+        "description": "IPTV canli yayin katalogu.",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTVV.cs3",
+        "name": "CanliTVV"
+    }
+]
