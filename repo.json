@@ -1,0 +1,8 @@
+{
+  "name": "Amakochi Eklentiler",
+  "description": "Ordan burdan surdan",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/plugins.json"
+  ]
+}

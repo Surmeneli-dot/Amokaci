@@ -1,0 +1,120 @@
+[
+    {
+        "fileHash": "sha256-6c866ea0a2ec37a1a5e3c7ec497b0c64299c2ba6516118c4befff1c775589a8f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 15898,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "punistek"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "CanliTV9",
+        "description": "Canli TV kategorileri ve kanal katalo\u011fu",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTV9.cs3",
+        "name": "CanliTV9"
+    },
+    {
+        "fileHash": "sha256-7f869f2738ccf85be996d1e390d52c8ac317483b155fc2c3b928672a10c456a3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 31737,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PUUTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 5,
+        "internalName": "CanliTVV",
+        "description": "IPTV canli yayin katalogu.",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTVV.cs3",
+        "name": "CanliTVV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=geil.win&sz=%size%",
+        "fileHash": "sha256-eb1a6648d4e937b014c7047e1204c81dfe49aba1614cb2421d462794a502dbfb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 31103,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PUUTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "CanliTVV1",
+        "description": "Canl\u0131 TV Kanallar\u0131 - geil.win katalo\u011fundan Spor, Belgesel, Sinema & Dizi kategorileri (otomatik yedek)",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTVV1.cs3",
+        "name": "CanliTVV1"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=trt.net.tr&sz=%size%",
+        "fileHash": "sha256-4dbd592b17a41c2c14579a2d438df3613cdd11945debf3f8c5e3450f02346e67",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 15677,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PUUTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "CanliTVV2",
+        "description": "PRO TV Kanallar\u0131 - Ulusal, Haber, Spor, Belgesel, M\u00fczik, \u00c7ocuk, Dini, Yerel, Avrupa, T\u00fcrk D\u00fcnyas\u0131, Azerbaycan, KKTC, Radyo kategorilerinde 300+ canl\u0131 yay\u0131n",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTVV2.cs3",
+        "name": "CanliTVV2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=blogtv.net.tr&sz=%size%",
+        "fileHash": "sha256-856f3b0fcbc0cd552eea517eb65adacc74a99ce42b1bc9d03200cf50cb4429c8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 18516,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PARS"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "CanliTVV3",
+        "description": "PuuBlog \u2014 Blog-TV katalo\u011fu (canl\u0131 TV: Ulusal, Sinema, Haber, Spor, \u00c7ocuk, Belgesel, M\u00fczik, Yerel \u2026). Worker M3U, BTV2 \u00e7\u00f6zme.",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTVV3.cs3",
+        "name": "CanliTVV3"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=trt.net.tr&sz=%size%",
+        "fileHash": "sha256-22f41070f006e4cb4c073193d1c279c033ac6f7636dbea6415ff702ff3108489",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Surmeneli-dot/Amokaci",
+        "fileSize": 16814,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "PUUTV"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "CanliTVV4",
+        "description": "TV Kanallar\u0131 - Ulusal, Ulusal HD, Ulusal Hevc, Haber, Spor, Belgesel, M\u00fczik, \u00c7ocuk, Ye\u015fil\u00e7am kategorilerinde canl\u0131 TV yay\u0131nlar\u0131",
+        "url": "https://raw.githubusercontent.com/Surmeneli-dot/Amokaci/builds/CanliTVV4.cs3",
+        "name": "CanliTVV4"
+    }
+]
